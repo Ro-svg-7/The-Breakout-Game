@@ -10,9 +10,17 @@ class Scoreboard(Turtle):
 
     def update_scoreboard(self):
         self.clear()
-        self.goto(-430, 330)
-        self.write(self.score, align="left", font=("Timer", 20, "normal"))
+        self.penup()
+        self.goto(-430, 312)
+        self.write(f"Score:{self.score}", align="left", font=("Timer", 20, "normal"))
 
     def score_scored(self):
         self.score += 1
+    
+    def game_over(self, score):
+        self.goto(0,0)
+        self.color("red")
+        self.write("THE END", align="center", font=("Courier", 80, "bold"))
+        self.goto(0,-60)
+        self.write(f"Your Score is: {score}", align="center", font=("Times", 40))
         

@@ -8,8 +8,8 @@ class Ball(Turtle):
        self.shapesize(2,2,5)
        self.penup()
        self.goto(x=0, y=0)
-       self.x_move = 10
-       self.y_move = 10
+       self.x_move = 13
+       self.y_move = 13
 
     def move_ball(self):
         new_x = self.xcor() + self.x_move
